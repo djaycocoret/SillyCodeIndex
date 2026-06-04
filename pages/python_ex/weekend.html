@@ -36,11 +36,10 @@ date = today.strftime("%b-%d-%Y")
 
 print(date)
 
-if weekday >= 3:
-
-   print("It is almost weekend! 🤯")
-elif weekday >= 4:
+if weekday > 4: 
    print("You have weekend! 🤯 🥳")
+elif weekday > 3:
+    print("It is almost weekend! 🤯")
 else:
    print("No weekend 🤯 😞")
     `

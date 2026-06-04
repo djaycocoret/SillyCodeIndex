@@ -11,14 +11,14 @@ display(date)
 print("Today's date:", date)
 print("today:", weekday)
 
-if weekday > 3:
-    print("It is almost weekend! 🤯")
-    display("It is almost weekend! 🤯")
 
-elif weekday > 4:
+if weekday > 4:
     print("You have weekend! 🤯 🥳")
     display("You have weekend! 🤯 🥳")
    
+elif weekday > 3:
+    print("It is almost weekend! 🤯")
+    display("It is almost weekend! 🤯")
 
 else:
     print("No weekend 🤯 😞")
